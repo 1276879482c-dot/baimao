@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "sorftime": {
+      "type": "streamableHttp",
+      "url": "https://mcp.sorftime.com?key=${AUTH_KEY}",
+      "description": "Sorftime Amazon Data Analysis MCP Server",
+      "capabilities": [
+        "产品查询 - 支持销量、销售额、价格、排名、星级、评论数等数据及历史趋势",
+        "产品属性查询 - 详细产品信息",
+        "关联产品查询 - 竞品分析",
+        "产品评论和问答 - 买家反馈和问题分析",
+        "关键词分析 - 产品关键词趋势",
+        "竞争分析 - 市场竞争强度分析",
+        "历史趋势 - 价格、排名、销量历史趋势"
+      ]
+    }
+  }
+}
