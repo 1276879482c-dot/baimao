@@ -1,0 +1,31 @@
+{
+  "asin": "B0CC1MY968",
+  "research_level": "2",
+  "timestamp": "2026-03-10T02:35:01.500012",
+  "data": {
+    "product_details": {
+      "error": "未找到 API Key",
+      "note": "请设置环境变量 SORFTIME_API_KEY"
+    },
+    "product_trends": {
+      "error": "未找到 API Key",
+      "note": "请设置环境变量 SORFTIME_API_KEY"
+    },
+    "product_reviews": {
+      "error": "未找到 API Key",
+      "note": "请设置环境变量 SORFTIME_API_KEY"
+    },
+    "product_keywords": {
+      "error": "未找到 API Key",
+      "note": "请设置环境变量 SORFTIME_API_KEY"
+    },
+    "product_ranking": {
+      "error": "未找到 API Key",
+      "note": "请设置环境变量 SORFTIME_API_KEY"
+    },
+    "market_analysis": {
+      "error": "未找到 API Key",
+      "note": "请设置环境变量 SORFTIME_API_KEY"
+    }
+  }
+}
