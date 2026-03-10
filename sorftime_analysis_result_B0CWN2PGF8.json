@@ -1,0 +1,44 @@
+{
+  "product_detail": {
+    "error": "未配置 Sorftime API Key",
+    "tool": "product_detail",
+    "arguments": {
+      "amzSite": "US",
+      "asin": "B0CWN2PGF8"
+    }
+  },
+  "product_reviews": {
+    "error": "未配置 Sorftime API Key",
+    "tool": "product_reviews",
+    "arguments": {
+      "amzSite": "US",
+      "asin": "B0CWN2PGF8",
+      "limit": 100
+    }
+  },
+  "product_traffic_terms": {
+    "error": "未配置 Sorftime API Key",
+    "tool": "product_traffic_terms",
+    "arguments": {
+      "amzSite": "US",
+      "asin": "B0CWN2PGF8"
+    }
+  },
+  "competitor_product_keywords": {
+    "error": "未配置 Sorftime API Key",
+    "tool": "competitor_product_keywords",
+    "arguments": {
+      "amzSite": "US",
+      "asin": "B0CWN2PGF8"
+    }
+  },
+  "product_trend": {
+    "error": "未配置 Sorftime API Key",
+    "tool": "product_trend",
+    "arguments": {
+      "amzSite": "US",
+      "asin": "B0CWN2PGF8",
+      "timeRange": "1year"
+    }
+  }
+}
