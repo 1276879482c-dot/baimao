@@ -1,0 +1,31 @@
+{
+  "asin": "B0CWN2PGF8",
+  "research_level": "2",
+  "analysis_time": "2026-03-10T02:51:02.683671",
+  "data": {
+    "product_details": {
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "note": "请确保 Sorftime MCP 服务器已配置并可用"
+    },
+    "product_trends": {
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "note": "请确保 Sorftime MCP 服务器已配置并可用"
+    },
+    "product_reviews": {
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "note": "请确保 Sorftime MCP 服务器已配置并可用"
+    },
+    "product_keywords": {
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "note": "请确保 Sorftime MCP 服务器已配置并可用"
+    },
+    "product_ranking": {
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "note": "请确保 Sorftime MCP 服务器已配置并可用"
+    },
+    "market_analysis": {
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "note": "请确保 Sorftime MCP 服务器已配置并可用"
+    }
+  }
+}

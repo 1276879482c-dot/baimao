@@ -1,0 +1,104 @@
+
+======================================================================
+【Sorftime 亚马逊产品调研分析报告】
+======================================================================
+
+ASIN: B0CWN2PGF8
+调研要求/提示词: 2
+分析时间: 2026-03-10T02:51:18.948569
+
+----------------------------------------------------------------------
+【分析内容】
+----------------------------------------------------------------------
+
+1. 产品基本信息：
+   {
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Authentication required"
+      }
+    ],
+    "isError": true
+  },
+  "id": 1,
+  "jsonrpc": "2.0"
+}
+
+2. 产品趋势：
+   {
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Authentication required"
+      }
+    ],
+    "isError": true
+  },
+  "id": 1,
+  "jsonrpc": "2.0"
+}
+
+3. 买家评论：
+   {
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Authentication required"
+      }
+    ],
+    "isError": true
+  },
+  "id": 1,
+  "jsonrpc": "2.0"
+}
+
+4. 关键词数据：
+   {
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Authentication required"
+      }
+    ],
+    "isError": true
+  },
+  "id": 1,
+  "jsonrpc": "2.0"
+}
+
+5. 产品排名趋势：
+   {
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Authentication required"
+      }
+    ],
+    "isError": true
+  },
+  "id": 1,
+  "jsonrpc": "2.0"
+}
+
+6. 市场分析：
+   {
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Authentication required"
+      }
+    ],
+    "isError": true
+  },
+  "id": 1,
+  "jsonrpc": "2.0"
+}
+
+======================================================================
