@@ -1,0 +1,85 @@
+{
+  "asin": "B0CWN2PGF8",
+  "research_level": "2",
+  "analysis_time": "2026-03-10T02:51:18.948569",
+  "data": {
+    "product_details": {
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Authentication required"
+          }
+        ],
+        "isError": true
+      },
+      "id": 1,
+      "jsonrpc": "2.0"
+    },
+    "product_trends": {
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Authentication required"
+          }
+        ],
+        "isError": true
+      },
+      "id": 1,
+      "jsonrpc": "2.0"
+    },
+    "product_reviews": {
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Authentication required"
+          }
+        ],
+        "isError": true
+      },
+      "id": 1,
+      "jsonrpc": "2.0"
+    },
+    "product_keywords": {
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Authentication required"
+          }
+        ],
+        "isError": true
+      },
+      "id": 1,
+      "jsonrpc": "2.0"
+    },
+    "product_ranking": {
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Authentication required"
+          }
+        ],
+        "isError": true
+      },
+      "id": 1,
+      "jsonrpc": "2.0"
+    },
+    "market_analysis": {
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Authentication required"
+          }
+        ],
+        "isError": true
+      },
+      "id": 1,
+      "jsonrpc": "2.0"
+    }
+  }
+}

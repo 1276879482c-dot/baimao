@@ -1,0 +1,31 @@
+{
+  "asin": "B0CWN2PGF8",
+  "research_level": "2",
+  "analysis_time": "2026-03-10T02:50:26.351253",
+  "data": {
+    "product_details": {
+      "error": "HTTP 406",
+      "response": "{\"error\":{\"code\":-32000,\"message\":\"Not Acceptable: Client must accept both application/json and text/event-stream\"},\"id\":\"\",\"jsonrpc\":\"2.0\"}"
+    },
+    "product_trends": {
+      "error": "HTTP 406",
+      "response": "{\"error\":{\"code\":-32000,\"message\":\"Not Acceptable: Client must accept both application/json and text/event-stream\"},\"id\":\"\",\"jsonrpc\":\"2.0\"}"
+    },
+    "product_reviews": {
+      "error": "HTTP 406",
+      "response": "{\"error\":{\"code\":-32000,\"message\":\"Not Acceptable: Client must accept both application/json and text/event-stream\"},\"id\":\"\",\"jsonrpc\":\"2.0\"}"
+    },
+    "product_keywords": {
+      "error": "HTTP 406",
+      "response": "{\"error\":{\"code\":-32000,\"message\":\"Not Acceptable: Client must accept both application/json and text/event-stream\"},\"id\":\"\",\"jsonrpc\":\"2.0\"}"
+    },
+    "product_ranking": {
+      "error": "HTTP 406",
+      "response": "{\"error\":{\"code\":-32000,\"message\":\"Not Acceptable: Client must accept both application/json and text/event-stream\"},\"id\":\"\",\"jsonrpc\":\"2.0\"}"
+    },
+    "market_analysis": {
+      "error": "HTTP 406",
+      "response": "{\"error\":{\"code\":-32000,\"message\":\"Not Acceptable: Client must accept both application/json and text/event-stream\"},\"id\":\"\",\"jsonrpc\":\"2.0\"}"
+    }
+  }
+}
