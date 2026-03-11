@@ -1,0 +1,19 @@
+{
+  "标题": "",
+  "品牌": "",
+  "价格": "",
+  "月销量": "",
+  "评分": "",
+  "评论数": "",
+  "BSR排名": "",
+  "上架时间": "",
+  "历史趋势": "",
+  "库存状态": "",
+  "核心词排名": "",
+  "自然流量词": "",
+  "差评关键词": "",
+  "Q&A分析": "",
+  "产品尺寸/重量": "",
+  "旺季时间": "",
+  "分析内容": "Sorftime MCP 服务器需要 API key 认证。当前环境未配置 Sorftime API key，无法获取 ASIN B0CWN2PGF8 的数据。\n\n要使用 Sorftime MCP 工具，需要：\n1. 注册/登录 Sorftime Enterprise Solutions 账户\n2. 激活 MCP 服务并获取 API key\n3. 在 Cursor 中配置 MCP 服务器（~/.config/cursor/mcp.json）\n4. 或设置环境变量 SORFTIME_API_KEY\n\n配置完成后，可以调用以下 Sorftime MCP 工具获取数据：\n- product_detail: 产品详情\n- product_reviews: 产品评论\n- product_traffic_terms: 流量关键词\n- product_trend: 销量/价格/排名历史趋势\n- product_qa: Q&A 分析"
+}

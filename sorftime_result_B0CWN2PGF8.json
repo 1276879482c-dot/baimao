@@ -1,0 +1,22 @@
+{
+  "asin": "B0CWN2PGF8",
+  "amz_site": "US",
+  "research_date": "2026-03-11T06:53:34.614550",
+  "data": {
+    "product_detail": {
+      "error": "需要 API key 认证"
+    },
+    "sales_trend": {
+      "error": "需要 API key 认证"
+    },
+    "keyword_rankings": {
+      "error": "需要 API key 认证"
+    },
+    "negative_review_analysis": {
+      "error": "需要 API key 认证"
+    },
+    "qa_analysis": {
+      "error": "需要 API key 认证"
+    }
+  }
+}
